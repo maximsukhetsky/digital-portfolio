@@ -6,7 +6,7 @@ export const LINKEDIN_RECOMMENDATIONS_URL = `${LINKEDIN_URL}/details/recommendat
 export const EXPERIENCE: readonly ExperienceEntry[] = [
   {
     role: "Frontend Developer",
-    company: "SeaRates",
+    company: "DP World",
     period: "Apr 2023 — Aug 2026",
     summary:
       "Built customer-facing and internal React and TypeScript applications for logistics and supply chain workflows — from Micro Frontend architecture and integration contracts to performance-critical, data-heavy interfaces.",
@@ -28,10 +28,10 @@ export const EXPERIENCE: readonly ExperienceEntry[] = [
     summary:
       "Moved from markup into product development: built a React-based HTML email editor, campaign management tables and forms, and data-collection tooling for the marketing team.",
     achievements: [
-      "Developed an HTML email editor with reusable React components and rich editing functionality.",
+      "Developed an HTML email editor with reusable React components and rich editing functionality, used by the project's 3 HTML coders and 10 client companies to write and edit HTML emails letters.",
       "Built data tables for displaying and managing email campaigns using Redux and Semantic UI React.",
       "Built complex forms with React Hook Form and integrated frontend applications with REST APIs.",
-      "Developed LinkedIn data parsers using Selenium and Cheerio, including proxy and user-agent rotation.",
+      "Developed LinkedIn data parsers using Selenium and Cheerio with proxy and user-agent rotation, collecting 1,500+ profiles.",
     ],
   },
   {
@@ -41,9 +41,10 @@ export const EXPERIENCE: readonly ExperienceEntry[] = [
     summary:
       "Owned responsive landing pages and HTML email templates that render consistently across browsers and email clients, and helped grow the team through interviews and mentoring.",
     achievements: [
-      "Developed responsive landing pages and HTML email templates, ensuring cross-browser and email client compatibility.",
-      "Maintained and optimized existing email templates, resolving rendering and production issues.",
-      "Conducted technical interviews for HTML Developer and trainee positions and mentored new team members through onboarding, code reviews, and technical guidance.",
+      "Developed 5,000+ unique HTML email templates, ensuring compatibility across email clients.",
+      "Developed responsive landing pages with cross-browser compatibility.",
+      "Maintained and optimized email templates, resolving rendering and production issues.",
+      "Interviewed trainee/junior candidates and mentored 2 hires, sharing best practices.",
     ],
   },
   {
